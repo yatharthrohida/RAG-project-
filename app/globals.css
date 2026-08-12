@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 270 50% 3%;
+    --foreground: 270 20% 95%;
+
+    --card: 270 45% 5%;
+    --card-foreground: 270 20% 95%;
+
+    --popover: 270 45% 5%;
+    --popover-foreground: 270 20% 95%;
+
+    --primary: 270 85% 65%;
+    --primary-foreground: 270 50% 6%;
+
+    --secondary: 270 40% 12%;
+    --secondary-foreground: 270 20% 95%;
+
+    --muted: 270 40% 12%;
+    --muted-foreground: 270 15% 65%;
+
+    --accent: 270 40% 18%;
+    --accent-foreground: 270 20% 98%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 270 20% 98%;
+
+    --border: 270 35% 18%;
+    --input: 270 35% 18%;
+    --ring: 270 85% 65%;
+
+    --radius: 0.75rem;
+  }
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Custom Purplish Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(23, 10, 36, 0.7);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(147, 51, 234, 0.4);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(168, 85, 247, 0.8);
+}
+
+/* Purplish Glassmorphism Panels */
+.glass-panel {
+  background: rgba(22, 10, 38, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(168, 85, 247, 0.15);
+}
+
+.glass-card {
+  background: rgba(38, 16, 64, 0.4);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(168, 85, 247, 0.12);
+}
+
+.glass-card:hover {
+  border-color: rgba(168, 85, 247, 0.4);
+  background: rgba(48, 20, 80, 0.6);
+  box-shadow: 0 0 20px rgba(147, 51, 234, 0.25);
+}
